@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",         // or ESNext
+    "module": "ESNext",         // or node16 / nodenext if you want Node.js behavior
+    "moduleResolution": "Node", // or "nodenext"
+    "lib": ["ES2022"],          // makes modern APIs available
+    "skipLibCheck": true,
+    "strict": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx",
+    "esModuleInterop": true,
+    "verbatimModuleSyntax": true
+  }
+}
